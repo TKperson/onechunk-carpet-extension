@@ -2,7 +2,6 @@ package com.birblett.mixin;
 
 import com.birblett.CarpetOneChunkSettings;
 import com.birblett.access.VaultCooldownAccess;
-
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;

@@ -2,7 +2,6 @@ package com.birblett.mixin;
 
 import com.birblett.CarpetOneChunkSettings;
 import com.birblett.access.VaultCooldownAccess;
-
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.block.entity.vault.VaultServerData;
 import org.spongepowered.asm.mixin.Mixin;

@@ -18,8 +18,8 @@
     "ShulkerMixin",
     "StructureTemplateMixin",
     "TheEndGatewayBlockEntityMixin",
-    "TrialSpawnerStateDataMixin",
     "TrialSpawnerMixin",
+    "TrialSpawnerStateDataMixin",
     "VaultServerDataMixin",
     "VaultServerMixin",
     "ZombieMixin"

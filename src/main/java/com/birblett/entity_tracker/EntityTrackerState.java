@@ -1,6 +1,5 @@
 package com.birblett.entity_tracker;
 
-import carpet.CarpetSettings;
 import carpet.utils.CommandHelper;
 import com.birblett.CarpetOneChunkExtension;
 import com.birblett.CarpetOneChunkSettings;
@@ -28,7 +27,6 @@ import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.TextColor;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
-import net.minecraft.server.permissions.Permissions;
 import net.minecraft.util.Util;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.saveddata.SavedData;

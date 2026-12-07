@@ -1,15 +1,10 @@
 package com.birblett.mixin;
 
-import carpet.CarpetSettings;
 import com.birblett.CarpetOneChunkSettings;
 import com.birblett.util.ConditionallyEmptyHashmap;
-import com.google.common.collect.Maps;
-import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
 import net.minecraft.core.Holder;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.saveddata.maps.*;
@@ -24,8 +19,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import org.spongepowered.asm.mixin.injection.invoke.arg.Args;
 
-import java.util.Collection;
-import java.util.List;
 import java.util.Map;
 
 @Mixin(MapItemSavedData.class)
